@@ -1,94 +1,87 @@
 import { useState } from "react";
-import Button from "./Button";
+import { Menu, X } from "lucide-react";
+
+const NAV_LINKS = [
+  { label: "Beranda", href: "#home" },
+  { label: "Tentang", href: "#tentang" },
+  { label: "Layanan", href: "#layanan" },
+  { label: "Galeri", href: "#galeri" },
+  { label: "Partner", href: "#partner" },
+];
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
 
-  const scrollKeBooking = () => {
-    setIsOpen(false); 
-    document.getElementById("booking")?.scrollIntoView({ behavior: "smooth" });
-  };
-
   return (
-    <header className="sticky top-4 z-50 px-4">
-      <nav className="max-w-7xl mx-auto bg-white rounded-full shadow-lg border border-stone-200/80 pl-4 pr-3 py-2 flex items-center justify-between">
-        <a href="#" className="flex items-center gap-3">
-          <div className="w-9 h-9 rounded-full bg-gradient-to-tr from-[#A84A39] to-[#E07A5F] shrink-0"></div>
-          <span className="font-bold text-stone-800 text-sm">
-            Pendopo Tentrem
-          </span>
+    <header className="sticky top-0 z-50 w-full bg-[#F3EFEA]/95 backdrop-blur-sm border-b border-stone-200/50">
+      {/* Baris Utama Navbar */}
+      <nav className="max-w-7xl mx-auto flex items-center justify-between px-6 lg:px-12 py-4 lg:py-5">
+        {/* 1. Brand / Logo Teks */}
+        <a
+          href="#home"
+          className="shrink-0 text-xl sm:text-2xl font-serif font-bold tracking-tight text-stone-900"
+        >
+          Zahra Dekorasi
         </a>
 
-        <div className="hidden md:flex items-center gap-8 text-sm font-medium text-stone-700">
-          <a href="#tentang" className="hover:text-[#527553] transition">
-            Tentang
-          </a>
-          <a href="#galeri" className="hover:text-[#527553] transition">
-            Galeri
-          </a>
-          <a href="#fasilitas" className="hover:text-[#527553] transition">
-            Fasilitas
-          </a>
-          <a href="#lokasi" className="hover:text-[#527553] transition">
-            Lokasi
-          </a>
-        </div>
+        {/* 2. Menu Desktop (Muncul mulai layar lg agar 5 link tetap lega) */}
+        <ul className="hidden lg:flex items-center gap-8 text-base font-medium text-stone-700">
+          {NAV_LINKS.map((item) => (
+            <li key={item.href}>
+              <a
+                href={item.href}
+                className="hover:text-[#B8934A] transition-colors"
+              >
+                {item.label}
+              </a>
+            </li>
+          ))}
+        </ul>
 
-        <div className="hidden md:block">
-          <Button
-            title="Cek Tanggal"
-            variant="normal"
-            onClick={scrollKeBooking}
-          />
-        </div>
+        {/* 3. Tombol CTA Desktop */}
+        <a
+          href="#booking"
+          className="hidden lg:inline-block rounded-full bg-[#B8934A] px-6 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-[#a17f3c]"
+        >
+          Booking Sekarang
+        </a>
 
+        {/* 4. Tombol Hamburger (Aktif di HP & Tablet) */}
         <button
           onClick={() => setIsOpen(!isOpen)}
-          className="md:hidden w-9 h-9 flex items-center justify-center rounded-full text-stone-700 hover:bg-stone-100 transition cursor-pointer"
+          className="lg:hidden rounded-full p-2 text-stone-800 hover:bg-black/5 transition cursor-pointer"
           aria-label="Toggle Menu"
         >
-          {isOpen ? "✕" : "☰"}
+          {isOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
         </button>
       </nav>
 
+      {/* 5. Dropdown Menu Mobile (Melayang di atas konten tanpa mendorong Hero) */}
       {isOpen && (
-        <div className="md:hidden max-w-7xl mx-auto mt-2 bg-white rounded-3xl shadow-xl border border-stone-200/80 p-5 flex flex-col gap-4">
-          <a
-            href="#tentang"
-            onClick={() => setIsOpen(false)}
-            className="text-sm font-medium text-stone-700 hover:text-[#527553] px-2 py-1"
-          >
-            Tentang
-          </a>
-          <a
-            href="#galeri"
-            onClick={() => setIsOpen(false)}
-            className="text-sm font-medium text-stone-700 hover:text-[#527553] px-2 py-1"
-          >
-            Galeri
-          </a>
-          <a
-            href="#fasilitas"
-            onClick={() => setIsOpen(false)}
-            className="text-sm font-medium text-stone-700 hover:text-[#527553] px-2 py-1"
-          >
-            Fasilitas
-          </a>
-          <a
-            href="#lokasi"
-            onClick={() => setIsOpen(false)}
-            className="text-sm font-medium text-stone-700 hover:text-[#527553] px-2 py-1"
-          >
-            Lokasi
-          </a>
+        <div className="lg:hidden absolute inset-x-4 top-full mt-2 rounded-3xl bg-[#F5F0E6] p-6 shadow-xl border border-stone-200/80">
+          <ul className="flex flex-col gap-4 text-base font-medium text-stone-800">
+            {NAV_LINKS.map((item) => (
+              <li key={item.href}>
+                <a
+                  href={item.href}
+                  onClick={() => setIsOpen(false)}
+                  className="block py-1 hover:text-[#B8934A] transition-colors"
+                >
+                  {item.label}
+                </a>
+              </li>
+            ))}
+          </ul>
 
-          <hr className="border-stone-200" />
+          <hr className="my-4 border-stone-300/60" />
 
-          <Button
-            title="Cek Tanggal"
-            variant="normal"
-            onClick={scrollKeBooking}
-          />
+          <a
+            href="#booking"
+            onClick={() => setIsOpen(false)}
+            className="block w-full rounded-full bg-[#B8934A] py-3 text-center text-sm font-semibold text-white shadow-sm hover:bg-[#a17f3c] transition"
+          >
+            Booking Sekarang
+          </a>
         </div>
       )}
     </header>
