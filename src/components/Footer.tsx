@@ -204,14 +204,22 @@ export default function Footer() {
                 {/* BAGIAN TENGAH: Newsletter & Get in touch */}
                 <div className="py-12 flex flex-col lg:flex-row lg:items-center justify-between gap-10">
                     {/* Form Newsletter */}
-                    {/* <div className="space-y-4 max-w-md w-full">
-                        <h4 className="font-serif text-xl text-white">Inspirasi & Promo</h4>
+                    <div className="space-y-4 w-full flex-1">
+                        <h4 className="font-serif text-xl text-white">Lihat Lokasi</h4>
                         <p className="text-sm text-neutral-400 leading-relaxed">
-                            Dapatkan inspirasi konsep dekorasi terbaru dan penawaran paket
-                            pernikahan langsung ke email Anda.
+                            Temukan lokasi galeri kami atau jadwalkan pertemuan tatap muka untuk merancang detail pelaminan indoor maupun outdoor bersama tim Zahra Decor.
                         </p>
 
-                        <form
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3961.8267553818487!2d106.77893940000001!3d-6.790924400000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69cd3e19e9d041%3A0x25d52f9f814213d9!2sZAHRA%20DEKORASI%20PAKET%20PERNIKAHAAN!5e0!3m2!1sid!2sid!4v1797076790371!5m2!1sid!2sid"
+                            className="w-full h-[300px] sm:h-[350px] md:h-[400px] rounded-xl border-0"
+                            allowFullScreen
+                            loading="lazy"
+                            referrerPolicy="no-referrer-when-downgrade"
+                            title="Lokasi Zahra Dekorasi"
+                        ></iframe>
+
+                        {/* <form
                             onSubmit={handleSubscribe}
                             className="relative flex items-center bg-[#181818] rounded-full p-1.5 pl-5 border border-white/10 focus-within:border-white/30 transition-colors"
                         >
@@ -235,8 +243,8 @@ export default function Footer() {
                             <p className="text-xs text-emerald-400">
                                 Terima kasih! Email Anda telah terdaftar.
                             </p>
-                        )}
-                    </div> */}
+                        )} */}
+                    </div>
 
                     {/* Get in touch */}
                     {/* <div className="space-y-2 lg:text-right">
