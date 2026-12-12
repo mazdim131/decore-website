@@ -75,7 +75,7 @@ const GALERY_CARDS = [
       "Ketika akan melangsungkan pernikahan, kamu pasti ingin tampil prima dan cantik jelita. Untuk menunjang harapan itu, kamu harus menemukan make up artist (MUA) yang tepat yang bisa merias wajahmu dengan ayu dan sesuai dengan bentuk wajah dan warna kulit",
     ctaText: "Lihat Galeri",
     linkUrl:
-      "https://drive.google.com/drive/folders/1XVZograp_YcKxEzEhiDT9g3yLOrB4aQH  ",
+      "https://drive.google.com/drive/folders/1XVZograp_YcKxEzEhiDT9g3yLOrB4aQH",
   },
 ];
 
@@ -90,7 +90,7 @@ const GALERY_ALL = [
     rating: "",
     price: "",
     priceUnit: "",
-    linkUrl: "#",
+    linkUrl: "https://drive.google.com/drive/folders/19Mlfa9FcbQaANIgVA7o6CCzGiR2SMdBr",
   },
   {
     imgUrl: fotoc2,
@@ -101,7 +101,7 @@ const GALERY_ALL = [
     rating: "",
     price: "",
     priceUnit: "",
-    linkUrl: "#",
+    linkUrl: "https://drive.google.com/drive/folders/19Mlfa9FcbQaANIgVA7o6CCzGiR2SMdBr",
   },
   {
     imgUrl: fotoc3,
@@ -112,7 +112,7 @@ const GALERY_ALL = [
     rating: "",
     price: "",
     priceUnit: "",
-    linkUrl: "#",
+    linkUrl: "https://drive.google.com/drive/folders/19Mlfa9FcbQaANIgVA7o6CCzGiR2SMdBr",
   },
   {
     imgUrl: fotoc4,
@@ -123,7 +123,7 @@ const GALERY_ALL = [
     rating: "",
     price: "",
     priceUnit: "",
-    linkUrl: "#",
+    linkUrl: "https://drive.google.com/drive/folders/19Mlfa9FcbQaANIgVA7o6CCzGiR2SMdBr",
   },
   {
     imgUrl: fotoc5,
@@ -134,7 +134,7 @@ const GALERY_ALL = [
     rating: "",
     price: "",
     priceUnit: "",
-    linkUrl: "#",
+    linkUrl: "https://drive.google.com/drive/folders/19Mlfa9FcbQaANIgVA7o6CCzGiR2SMdBr",
   },
   {
     imgUrl: fotoc6,
@@ -145,7 +145,7 @@ const GALERY_ALL = [
     rating: "",
     price: "",
     priceUnit: "",
-    linkUrl: "#",
+    linkUrl: "https://drive.google.com/drive/folders/19Mlfa9FcbQaANIgVA7o6CCzGiR2SMdBr",
   },
   // slide 2 gallery tenda
   {
@@ -157,7 +157,7 @@ const GALERY_ALL = [
     rating: "",
     price: "",
     priceUnit: "",
-    linkUrl: "#",
+    linkUrl: "https://drive.google.com/drive/folders/17UhyJGH06cFStST2MfMMWKs96fjGBSux",
   },
   {
     imgUrl: fotoc7,
@@ -168,7 +168,7 @@ const GALERY_ALL = [
     rating: "",
     price: "",
     priceUnit: "",
-    linkUrl: "#",
+    linkUrl: "https://drive.google.com/drive/folders/17UhyJGH06cFStST2MfMMWKs96fjGBSux",
   },
   {
     imgUrl: fotoc8,
@@ -179,7 +179,7 @@ const GALERY_ALL = [
     rating: "",
     price: "",
     priceUnit: "",
-    linkUrl: "#",
+    linkUrl: "https://drive.google.com/drive/folders/17UhyJGH06cFStST2MfMMWKs96fjGBSux",
   },
   {
     imgUrl: fotoc9,
@@ -190,7 +190,7 @@ const GALERY_ALL = [
     rating: "",
     price: "",
     priceUnit: "",
-    linkUrl: "#",
+    linkUrl: "https://drive.google.com/drive/folders/17UhyJGH06cFStST2MfMMWKs96fjGBSux",
   },
   {
     imgUrl: fotoc10,
@@ -201,7 +201,7 @@ const GALERY_ALL = [
     rating: "",
     price: "",
     priceUnit: "",
-    linkUrl: "#",
+    linkUrl: "https://drive.google.com/drive/folders/17UhyJGH06cFStST2MfMMWKs96fjGBSux",
   },
   {
     imgUrl: fotoc11,
@@ -212,7 +212,7 @@ const GALERY_ALL = [
     rating: "",
     price: "",
     priceUnit: "",
-    linkUrl: "#",
+    linkUrl: "https://drive.google.com/drive/folders/17UhyJGH06cFStST2MfMMWKs96fjGBSux",
   },
   // slide 3 make up artist
   {
@@ -224,7 +224,7 @@ const GALERY_ALL = [
     rating: "",
     price: "",
     priceUnit: "",
-    linkUrl: "#",
+    linkUrl: "https://drive.google.com/drive/folders/1XVZograp_YcKxEzEhiDT9g3yLOrB4aQH",
   },
   {
     imgUrl: fotoc13,
@@ -235,7 +235,7 @@ const GALERY_ALL = [
     rating: "",
     price: "",
     priceUnit: "",
-    linkUrl: "#",
+    linkUrl: "https://drive.google.com/drive/folders/1XVZograp_YcKxEzEhiDT9g3yLOrB4aQH",
   },
   {
     imgUrl: fotoc14,
@@ -246,7 +246,7 @@ const GALERY_ALL = [
     rating: "",
     price: "",
     priceUnit: "",
-    linkUrl: "#",
+    linkUrl: "https://drive.google.com/drive/folders/1XVZograp_YcKxEzEhiDT9g3yLOrB4aQH",
   },
 ];
 
@@ -415,10 +415,11 @@ export default function Hero() {
   const kirimWhatsApp = (e) => {
     e.preventDefault();
     const pesan = `Halo Kak, saya ${name} ingin cek ketersediaan: \n Gedung: ${gedung} \n dari tanggal: ${checkIn || "-"} \n sampai: ${checkOut || "-"} \n Total Sewa: ${malam} Hari, \n apakah tersedia?`;
-    window.open(
-      `https://wa.me/6287861879979?text=${encodeURIComponent(pesan)}`,
-      "_blank",
-    );
+    const url = `https://wa.me/6287861879979?text=${encodeURIComponent(pesan)}`;
+    const opened = window.open(url, "_blank", "noopener,noreferrer");
+    if (!opened) {
+      window.location.href = url;
+    }
   };
 
   return (

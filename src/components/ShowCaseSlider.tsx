@@ -120,6 +120,7 @@ export default function ShowcaseSlider({
                 <div
                     ref={sliderRef}
                     onScroll={checkScrollButtons}
+                    data-lenis-prevent
                     className="flex items-stretch gap-6 overflow-x-auto snap-x snap-mandatory scroll-smooth pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
                 >
                     {items.map((item, index) => {

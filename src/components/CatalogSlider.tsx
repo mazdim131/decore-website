@@ -145,6 +145,7 @@ export default function CatalogSlider({
                 <div
                     ref={sliderRef}
                     onScroll={handleScroll}
+                    data-lenis-prevent
                     className="flex items-start overflow-x-auto snap-x snap-mandatory scroll-smooth gap-6 pb-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
                 >
                     {slides.map((group, slideIdx) => (
