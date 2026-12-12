@@ -416,7 +416,7 @@ export default function Hero() {
     e.preventDefault();
     const pesan = `Halo Kak, saya ${name} ingin cek ketersediaan: \n Gedung: ${gedung} \n dari tanggal: ${checkIn || "-"} \n sampai: ${checkOut || "-"} \n Total Sewa: ${malam} Hari, \n apakah tersedia?`;
     window.open(
-      `https://wa.me/6285710276264?text=${encodeURIComponent(pesan)}`,
+      `https://wa.me/6287861879979?text=${encodeURIComponent(pesan)}`,
       "_blank",
     );
   };
