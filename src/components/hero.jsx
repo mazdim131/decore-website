@@ -472,7 +472,7 @@ export default function Hero() {
               {/* Input 1: Pilihan Area / Paket */}
               <div>
                 <label className="block text-xs font-semibold text-stone-800 mb-1.5">
-                  Pilihan Area
+                  Pilihan Gedung
                 </label>
                 <div className="flex items-center justify-between border border-stone-200 rounded-xl px-3.5 py-2.5 bg-stone-50/50">
                   <select
@@ -512,7 +512,7 @@ export default function Hero() {
               {/* Input 3: Check In */}
               <div>
                 <label className="block text-xs font-semibold text-stone-800 mb-1.5">
-                  Tanggal Resepsi
+                  Tanggal Resepsi (dimulai)
                 </label>
                 <div className="flex items-center justify-between border border-stone-200 rounded-xl px-3.5 py-2.5 bg-stone-50/50">
                   <input
@@ -530,7 +530,7 @@ export default function Hero() {
               {/* Input 4: Check Out */}
               <div>
                 <label className="block text-xs font-semibold text-stone-800 mb-1.5">
-                  Check Out
+                  Check Out (berakhir)
                 </label>
                 <div className="flex items-center justify-between border border-stone-200 rounded-xl px-3.5 py-2.5 bg-stone-50/50">
                   <input
