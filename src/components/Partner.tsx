@@ -19,7 +19,7 @@ interface TestimonialSliderProps {
 export default function TestimonialSlider({
     headingTop = "Every",
     headingBottom = "Journey Has a Story to Tell",
-    subheading = "Setiap pernikahan memiliki cerita istimewa. Dengarkan kisah para pasangan yang telah mempercayakan hari bahagianya bersama Zahra Dekorasi.",
+    subheading = "Setiap pernikahan memiliki cerita istimewa. Dengarkan kisah para pasangan yang telah mempercayakan hari bahagianya bersama Decore.",
     items = [],
 }: TestimonialSliderProps) {
     const [activeIndex, setActiveIndex] = useState(0);

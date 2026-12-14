@@ -17,7 +17,7 @@ interface ShowcaseSliderProps {
 }
 
 export default function ShowcaseSlider({
-    badgeText = "ZAHRA DEKORASI • SIGNATURE COLLECTION",
+    badgeText = "Decore • SIGNATURE COLLECTION",
     heading = "The Standard.",
     subheading = "Kami tidak sekadar mengikuti tren; kami menghadirkan standar keindahan dan detail dekorasi pernikahan yang tak terlupakan.",
     items = [],

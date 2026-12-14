@@ -21,7 +21,7 @@ export default function Navbar() {
           href="#home"
           className="shrink-0 text-xl sm:text-2xl font-serif font-bold tracking-tight text-stone-900"
         >
-          Zahra Dekorasi
+          Decore  
         </a>
 
         {/* 2. Menu Desktop (Muncul mulai layar lg agar 5 link tetap lega) */}

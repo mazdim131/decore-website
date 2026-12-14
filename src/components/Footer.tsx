@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import { ArrowRight, Globe } from "lucide-react";
-import footerImg from "../assets/assetAbout/footerImg.jpg";
+import footerImg from "../assets/heroimg.jpg";
 
 export default function Footer() {
     const [email, setEmail] = useState("");
@@ -111,7 +111,7 @@ export default function Footer() {
                     <div className="lg:col-span-5 lg:pl-12 flex flex-col justify-between space-y-6">
                         <div className="space-y-4">
                             <h3 className="text-2xl font-medium tracking-wider uppercase text-white">
-                                ZAHRA Dekorasi
+                                Decore
                             </h3>
                             <p className="text-sm text-neutral-400 leading-relaxed max-w-sm">
                                 Merancang konsep dan detail dekorasi pernikahan indoor maupun
@@ -124,10 +124,10 @@ export default function Footer() {
                             <div className="flex items-center gap-2.5">
                                 {/* Instagram SVG */}
                                 <a
-                                    href="https://instagram.com/zahraa_dekorasi"
+                                    href=""
                                     target="_blank"
                                     rel="noreferrer"
-                                    aria-label="Instagram Zahra Dekorasi"
+                                    aria-label="Instagram Decore"
                                     className="w-8 h-8 rounded bg-white/10 hover:bg-white hover:text-black flex items-center justify-center transition-colors"
                                 >
                                     <svg
@@ -147,10 +147,10 @@ export default function Footer() {
 
                                 {/* WhatsApp SVG */}
                                 <a
-                                    href="https://desty.page/zahradekorasi"
+                                    href=""
                                     target="_blank"
                                     rel="noreferrer"
-                                    aria-label="WhatsApp Zahra Dekorasi"
+                                    aria-label="WhatsApp Decore"
                                     className="w-8 h-8 rounded bg-white/10 hover:bg-white hover:text-black flex items-center justify-center transition-colors"
                                 >
                                     <svg
@@ -170,7 +170,7 @@ export default function Footer() {
                                 {/* TikTok SVG */}
                                 <a
                                     href="#tiktok"
-                                    aria-label="TikTok Zahra Dekorasi"
+                                    aria-label="TikTok Decore"
                                     className="w-8 h-8 rounded bg-white/10 hover:bg-white hover:text-black flex items-center justify-center transition-colors"
                                 >
                                     <svg
@@ -188,10 +188,10 @@ export default function Footer() {
 
                                 {/* Website / Desty Page */}
                                 <a
-                                    href="https://desty.page/zahradekorasi"
+                                    href=""
                                     target="_blank"
                                     rel="noreferrer"
-                                    aria-label="Desty Page Zahra Dekorasi"
+                                    aria-label="Desty Page Decore"
                                     className="w-8 h-8 rounded bg-white/10 hover:bg-white hover:text-black flex items-center justify-center transition-colors"
                                 >
                                     <Globe className="w-4 h-4" />
@@ -207,16 +207,16 @@ export default function Footer() {
                     <div className="space-y-4 w-full flex-1">
                         <h4 className="font-serif text-xl text-white">Lihat Lokasi</h4>
                         <p className="text-sm text-neutral-400 leading-relaxed">
-                            Temukan lokasi galeri kami atau jadwalkan pertemuan tatap muka untuk merancang detail pelaminan indoor maupun outdoor bersama tim Zahra Decor.
+                            Temukan lokasi galeri kami atau jadwalkan pertemuan tatap muka untuk merancang detail pelaminan indoor maupun outdoor bersama tim Decore.
                         </p>
 
                         <iframe
-                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3961.8267553818487!2d106.77893940000001!3d-6.790924400000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69cd3e19e9d041%3A0x25d52f9f814213d9!2sZAHRA%20DEKORASI%20PAKET%20PERNIKAHAAN!5e0!3m2!1sid!2sid!4v1797076790371!5m2!1sid!2sid"
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d16328182.349117318!2d107.22412313636445!3d-2.381384825519119!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2c4c07d7496404b7%3A0xe37b4de71badf485!2sIndonesia!5e0!3m2!1sen!2sid!4v1797258266525!5m2!1sen!2sid"
                             className="w-full h-[300px] sm:h-[350px] md:h-[400px] rounded-xl border-0"
                             allowFullScreen
                             loading="lazy"
                             referrerPolicy="no-referrer-when-downgrade"
-                            title="Lokasi Zahra Dekorasi"
+                            title="Lokasi Decore"
                         ></iframe>
 
                         {/* <form
@@ -262,24 +262,24 @@ export default function Footer() {
                 <div className="relative w-full h-48 sm:h-64 md:h-72 rounded-2xl overflow-hidden my-4 flex items-center justify-center">
                     <img
                         src={footerImg}
-                        alt="Zahra Decor Wedding Setup"
+                        alt="Decore Wedding Setup"
                         className="absolute inset-0 w-full h-full object-cover object-center brightness-[0.42]"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-black/30" />
                     <h2 className="relative z-10 text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-light tracking-[0.14em] uppercase text-white/95 select-none text-center px-4">
-                        ZAHRA DEKORASI
+                        Decore
                     </h2>
                 </div>
 
                 {/* BAGIAN PALING BAWAH: Copyright & Policy Links */}
                 <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-400">
                     <p>
-                        2026 © <span className="font-serif text-neutral-300">Zahra Dekorasi</span>. All rights reserved.
+                        2026 © <span className="font-serif text-neutral-300">Decore</span>. All rights reserved.
                     </p>
 
                     <div className="flex items-center gap-4">
                         <a href="#privacy" className="hover:text-white transition-colors">
-                            <strong>Hubungi Kami:</strong> hello@zahradecor.id
+                            <strong>Hubungi Kami:</strong> hello@decore.id
                         </a>
                     </div>
                 </div>

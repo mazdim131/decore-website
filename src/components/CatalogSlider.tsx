@@ -25,7 +25,7 @@ export default function CatalogSlider({
     headingTitle = "Temukan Konsep",
     headingItalic = "Dekorasi",
     headingRest = "Impian Pernikahanmu",
-    description = "Pilihan paket dekorasi pelaminan, akad nikah, hingga resepsi gedung yang dirancang khusus dengan detail estetika terbaik dari Zahra Dekorasi.",
+    description = "Pilihan paket dekorasi pelaminan, akad nikah, hingga resepsi gedung yang dirancang khusus dengan detail estetika terbaik dari Decore.",
     items = [],
 }: CatalogSliderProps) {
     const sliderRef = useRef<HTMLDivElement>(null);
